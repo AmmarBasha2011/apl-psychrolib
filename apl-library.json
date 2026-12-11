@@ -1,0 +1,20 @@
+{
+  "name": "psychrolib",
+  "package": "PsychroLib",
+  "version": "1.0.0",
+  "title": "مكتبة psychrolib للغة APL",
+  "description": "مكتبة psychrolib للغة APL. كلمات عربية للغة APL تلف حزمة psychrolib.",
+  "entry": "psychrolib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "PsychroLib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "psychrolib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-psychrolib"
+}
